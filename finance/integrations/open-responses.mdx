@@ -70,8 +70,8 @@ result = qwed.handle_tool_call("transfer_funds", {"amount": 999})
 
 ```text
 ┌─────────────┐     ┌─────────────┐     ┌─────────────────┐
-│    LLM       │────▶│    QWED     │────▶│  Verified Result │
-│  Tool Call   │     │  Intercept  │     │  (with receipt)  │
+│    LLM      │────▶│    QWED     │────▶│ Verified Result │
+│  Tool Call  │     │  Intercept  │     │  (with receipt) │
 └─────────────┘     └─────────────┘     └─────────────────┘
                           │
                   Has verification_fn?
@@ -100,7 +100,7 @@ result = qwed.handle_tool_call("transfer_funds", {"amount": 999})
 | `calculate_npv` | Net Present Value | SymPy | `COMPUTED` |
 | `calculate_loan_payment` | Monthly loan payment | SymPy | `COMPUTED` |
 | `check_aml_compliance` | AML threshold check | Z3 | `COMPUTED` |
-| `price_option` | Black-Scholes pricing | Calculus | `COMPUTED` |
+| `price_option` | Black-Scholes pricing | mpmath | `COMPUTED` |
 
 <Info>
 All built-in tools return `COMPUTED` status because they perform deterministic calculations without comparing against an LLM claim.
