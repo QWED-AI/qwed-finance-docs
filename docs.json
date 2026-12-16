@@ -30,7 +30,7 @@
       },
       {
         "label": "QWED Docs",
-        "href": "https://docs.qwedai.tech"
+        "href": "https://docs.qwedai.tech/intro"
       },
       {
         "label": "Support",
@@ -134,7 +134,7 @@
         "items": [
           {
             "label": "QWED Docs",
-            "href": "https://docs.qwedai.tech"
+            "href": "https://docs.qwedai.tech/intro"
           },
           {
             "label": "QWED UCP",
